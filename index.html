@@ -121,13 +121,13 @@ src="https://www.facebook.com/tr?id=2186779495379545&ev=PageView&noscript=1"
     </div>
   </main>
 <script>
-    // Automatically open the Telegram channel after 50 seconds.
+    // Automatically open the Telegram channel after 5 seconds.
   // Replace YOUR_CHANNEL_USERNAME in the button URL with your real channel link.
     (function () {
       const joinButton = document.getElementById('telegramJoin');
       const countdown = document.getElementById('countdown');
       if (!joinButton || !countdown) return;
-      let secondsLeft = 50;
+      let secondsLeft = 5;
       const timer = window.setInterval(function () {
         secondsLeft -= 1;
         countdown.textContent = secondsLeft;
