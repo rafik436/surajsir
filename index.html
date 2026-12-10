@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2186779495379545');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2186779495379545&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fffaf5">
@@ -71,7 +88,7 @@
       <p class="sub">Join our Telegram channel and stay connected with the latest lessons, daily updates and helpful resources.</p>
 
       <!-- Replace YOUR_CHANNEL_USERNAME with your actual Telegram channel username/link. -->
-      <a class="cta" id="telegramJoin" href="https://t.me/YOUR_CHANNEL_USERNAME" target="_blank" rel="noopener">
+      <a class="cta" id="telegramJoin" href="https://wa.link/u4ec5r" target="_blank" rel="noopener">
         <span class="telegram">➤</span> MSG NOW <span class="arrow">→</span>
       </a>
       <div class="status" id="redirectStatus">STATUS: <b>READY</b> &nbsp;·&nbsp; AUTO-REDIRECT IN <b id="countdown">5</b> SECONDS</div>
@@ -104,13 +121,13 @@
     </div>
   </main>
 <script>
-    // Automatically open the Telegram channel after 5 seconds.
+    // Automatically open the Telegram channel after 50 seconds.
   // Replace YOUR_CHANNEL_USERNAME in the button URL with your real channel link.
     (function () {
       const joinButton = document.getElementById('telegramJoin');
       const countdown = document.getElementById('countdown');
       if (!joinButton || !countdown) return;
-      let secondsLeft = 5;
+      let secondsLeft = 50;
       const timer = window.setInterval(function () {
         secondsLeft -= 1;
         countdown.textContent = secondsLeft;
